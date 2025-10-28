@@ -1,9 +1,6 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Hosts文件快速编辑器 - GUI版本
+Hosts文件快速编辑器 
 支持 Windows, Linux, macOS
-使用 PyQt5 实现跨平台图形界面
 """
 
 import sys
@@ -292,61 +289,6 @@ class HostsEditorGUI(QMainWindow):
         layout.addWidget(list_group)
         
         self.tab_widget.addTab(edit_widget, "编辑")
-    
-    # def create_quick_add_tab(self):
-    #     """创建快速添加标签页"""
-    #     quick_widget = QWidget()
-    #     layout = QVBoxLayout(quick_widget)
-    #     
-    #     # 预设规则
-    #     preset_group = QGroupBox("预设规则")
-    #     preset_layout = QGridLayout(preset_group)
-    #     
-    #     # 广告屏蔽
-    #     adblock_btn = QPushButton("添加广告屏蔽规则")
-    #     adblock_btn.clicked.connect(lambda: self.add_preset_rules("adblock"))
-    #     preset_layout.addWidget(adblock_btn, 0, 0)
-    #     
-    #     # 社交媒体屏蔽
-    #     social_btn = QPushButton("添加社交媒体屏蔽")
-    #     social_btn.clicked.connect(lambda: self.add_preset_rules("social"))
-    #     preset_layout.addWidget(social_btn, 0, 1)
-    #     
-    #     # 视频网站屏蔽
-    #     video_btn = QPushButton("添加视频网站屏蔽")
-    #     video_btn.clicked.connect(lambda: self.add_preset_rules("video"))
-    #     preset_layout.addWidget(video_btn, 1, 0)
-    #     
-    #     # 游戏网站屏蔽
-    #     game_btn = QPushButton("添加游戏网站屏蔽")
-    #     game_btn.clicked.connect(lambda: self.add_preset_rules("game"))
-    #     preset_layout.addWidget(game_btn, 1, 1)
-    #     
-    #     layout.addWidget(preset_group)
-    #     
-    #     # 自定义批量添加
-    #     custom_group = QGroupBox("自定义批量添加")
-    #     custom_layout = QVBoxLayout(custom_group)
-    #     
-    #     self.custom_text = QTextEdit()
-    #     self.custom_text.setPlaceholderText("每行一个域名，例如:\nfacebook.com\ntwitter.com\nyoutube.com")
-    #     custom_layout.addWidget(self.custom_text)
-    #     
-    #     custom_btn_layout = QHBoxLayout()
-    #     
-    #     self.add_custom_btn = QPushButton("添加自定义规则")
-    #     self.add_custom_btn.clicked.connect(self.add_custom_rules)
-    #     custom_btn_layout.addWidget(self.add_custom_btn)
-    #     
-    #     self.clear_custom_btn = QPushButton("清空")
-    #     self.clear_custom_btn.clicked.connect(self.custom_text.clear)
-    #     custom_btn_layout.addWidget(self.clear_custom_btn)
-    #     
-    #     custom_layout.addLayout(custom_btn_layout)
-    #     
-    #     layout.addWidget(custom_group)
-    #     
-    #     self.tab_widget.addTab(quick_widget, "快速添加")
     
     def create_backup_tab(self):
         """创建备份标签页"""
